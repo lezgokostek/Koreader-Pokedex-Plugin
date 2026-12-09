@@ -1,5 +1,3 @@
-# Koreader-Pokedex-Plugin
-A small Koreader plugin designed to provide a simplistic yet functional Pokédex to allow searching for Pokémon by types, generation and name.
 # KOReader Pokédex (`pokedex.koplugin`)
 
 An interactive, all-generation Pokédex plugin (Generations 1–9, 1,025 Pokémon) built in Lua for **KOReader** on jailbroken e-ink devices.
